@@ -1,0 +1,7 @@
+i. Create a file named 'db.json' and add content inside manyally...
+ii. Install json-server : 
+    --> 'npm install -g json-server' or 'npm install json-server'
+iii. Start the server : 
+    --> npx json-server --watch db.json --port 3000
+iv. Now visit in browser :
+    --> http://localhost:3000/todos
